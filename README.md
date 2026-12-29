@@ -4,7 +4,7 @@ Author: Shannon Eldridge-Kuehn
 
 Copywright: September 18, 2026
 
-Companion repo for the Cloudy Musings post [**When Azure Arc Says 400 Bad Request, the Network Is Probably Fine**](https://www.shankuehn.io/post/when-azure-arc-says-400-bad-request-the-network-is-probably-fine).
+Companion repo for the Wrong Roads Worth Taking post [**When Azure Arc Says 400 Bad Request, the Network Is Probably Fine**](https://wrongroadsworthtaking.com/post/when-azure-arc-says-400-bad-request-the-network-is-probably-fine/).
 
 When the portal-generated Azure Arc onboarding script fails on a Windows Server, these scripts prove each dependency one layer at a time instead of guessing at the firewall.
 
