@@ -15,7 +15,7 @@
       7. Run azcmagent connect (optional, requires -Connect)
       8. Run azcmagent show
 
-    Companion to the Cloudy Musings post "When Azure Arc Says 400 Bad Request,
+    Companion to the Wrong Roads Worth Taking post "When Azure Arc Says 400 Bad Request,
     the Network Is Probably Fine".
 
 .PARAMETER SubscriptionId
